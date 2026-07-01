@@ -1,0 +1,1048 @@
+canonical_identifier: bkk:krp/KR6v0592/v1
+canonical_location: https://kanripo.org/bkk/KR6v0592/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 學佛三要
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/Y/Y15/Y15n0015.xml
+    old_id: Y15n0015
+  edition:
+    short: bkk
+editions:
+- short: 印順
+  label: 印順
+  source_xml_id: wit.orig
+- short: 'Y'
+assets:
+  parts:
+  - {seq: 1, filename: KR6v0592_001.yaml, hash: 'sha256:139e6cd9c109977b2e6d3a0462aa8d9428d9ccae739434649324eba0bc52f79d'}
+  - {seq: 2, filename: KR6v0592_002.yaml, hash: 'sha256:04f06c477254bb57f586ffbb091f94f501ef00137543361ad957d6981f3385f9'}
+  - {seq: 3, filename: KR6v0592_003.yaml, hash: 'sha256:98351998bf3ccb244ebd889d03f7769bedaa2940aa61418a0bb3977d778595e2'}
+  - {seq: 4, filename: KR6v0592_004.yaml, hash: 'sha256:a86e67e897a860ce3ffa1f52c4b39addc830560eef4f2a9100dd2cfbc669996c'}
+  - {seq: 5, filename: KR6v0592_005.yaml, hash: 'sha256:254560891223c4ec4ff912add8dc8c02a8f80679a7cca35b2c3a946bfbdf44a7'}
+  - {seq: 6, filename: KR6v0592_006.yaml, hash: 'sha256:a1ba64e1eb362e2e71ee52e085b5431a832999876744549fad1d31582e93bcd3'}
+  - {seq: 7, filename: KR6v0592_007.yaml, hash: 'sha256:31a7c12355eb756a2c57d4aa31905d95b06f629c998b8a87844778cc9bbc8c4e'}
+  - {seq: 8, filename: KR6v0592_008.yaml, hash: 'sha256:d236409df44c363cbcba4034045d9ad0cfd6537e024fd134b27c3562b3d7e12f'}
+  - {seq: 9, filename: KR6v0592_009.yaml, hash: 'sha256:8f293b993360370a9dbe7458c8a41605c172320230bdfca9ce758c7ff78821cd'}
+  - {seq: 10, filename: KR6v0592_010.yaml, hash: 'sha256:2dfb8621f1e710a952e56185c258b350e9ae89f3408f6ffc2790a38126371e72'}
+  - {seq: 11, filename: KR6v0592_011.yaml, hash: 'sha256:471aaaa075c7afec4b2b625b9d52d7fbfe77468eb19973894082529848c0c755'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0592_001.markers.yaml, hash: 'sha256:4ec57221def751ae4937d2a88fdd36ad6a503823d881547e1b0c85efd884518d'}
+  - {seq: 2, role: markers, filename: assets/KR6v0592_002.markers.yaml, hash: 'sha256:41ebb58b557c6f9fde79dd7b30c05ef47bbc3df7e7d54328d059dbc7a4cbad58'}
+  - {seq: 3, role: markers, filename: assets/KR6v0592_003.markers.yaml, hash: 'sha256:5e954121c87da26c9c81f0af936932224fe1afe37f1898f3d7125fbd0fe2faa2'}
+  - {seq: 4, role: markers, filename: assets/KR6v0592_004.markers.yaml, hash: 'sha256:b83ff5690f66c0a3dbf937f710fca84c11a21425f1a81722f35b0362829fdf2f'}
+  - {seq: 5, role: markers, filename: assets/KR6v0592_005.markers.yaml, hash: 'sha256:e6004bc235d3ac2f224351e18ba7dcb845e9df73f79773e0179f9d0526ca62d5'}
+  - {seq: 6, role: markers, filename: assets/KR6v0592_006.markers.yaml, hash: 'sha256:6a356008a5e51bdccd91a31e6a02d18d4bda60f4868568b4be80671782907184'}
+  - {seq: 7, role: markers, filename: assets/KR6v0592_007.markers.yaml, hash: 'sha256:b42eb9f8876113667d8b9e8c578b0ce0be3f8a4f86c2f0f790186eada08dc5cf'}
+  - {seq: 8, role: markers, filename: assets/KR6v0592_008.markers.yaml, hash: 'sha256:0f62d6751a7cbc93505b8b3b4e1e99142dd706032affd189e8ebc251bbfa23b5'}
+  - {seq: 9, role: markers, filename: assets/KR6v0592_009.markers.yaml, hash: 'sha256:98c32bf61e163d92377b59e065e9217634f0e19949e96b4d2ea8f05fdd9b8eda'}
+  - {seq: 10, role: markers, filename: assets/KR6v0592_010.markers.yaml, hash: 'sha256:43bba5bfa12b363a0958af8ec0469b7187249abb25e664b5ac08e965c2645dfb'}
+  - {seq: 11, role: markers, filename: assets/KR6v0592_011.markers.yaml, hash: 'sha256:a89c7afccadd36609c61dd7c6bad176679543717b7324fbfc0cd4892afc0192f'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0592_Y_001-juan-start
+    span:
+    - body
+    - 0
+    - 6677
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0592_Y_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 一、學佛之根本意趣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0592_Y_001-mulu-2
+    span:
+    - body
+    - 7
+    - 7
+  label: 一　人生所為何事
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0592_Y_001-mulu-3
+    span:
+    - body
+    - 1827
+    - 1827
+  label: 二　我在宇宙之間
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0592_Y_001-mulu-4
+    span:
+    - body
+    - 3655
+    - 3655
+  label: 三　學佛是人生向上事
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0592_Y_001-mulu-5
+    span:
+    - body
+    - 5423
+    - 5423
+  label: 四　學佛的切要行解
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0592_Y_002-juan-start
+    span:
+    - body
+    - 0
+    - 7407
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0592_Y_002-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 二、生生不已之流
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0592_Y_002-mulu-2
+    span:
+    - body
+    - 688
+    - 688
+  label: 一　有情為本
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0592_Y_002-mulu-3
+    span:
+    - body
+    - 1278
+    - 1278
+  label: 二　有情為繼往開來的瀑流
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0592_Y_002-mulu-4
+    span:
+    - body
+    - 2487
+    - 2487
+  label: 三　有情為即心色而非心色的存在
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0592_Y_002-mulu-5
+    span:
+    - body
+    - 3663
+    - 3663
+  label: 四　前生與後世
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0592_Y_002-mulu-6
+    span:
+    - body
+    - 5501
+    - 5501
+  label: 五　流轉者誰
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0592_Y_002-mulu-7
+    span:
+    - body
+    - 6283
+    - 6283
+  label: 六　生命的光光之網
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0592_Y_002-mulu-8
+    span:
+    - body
+    - 7048
+    - 7048
+  label: 七　生命的愛悅與悲哀
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0592_Y_003-juan-start
+    span:
+    - body
+    - 0
+    - 7231
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0592_Y_003-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 三、心為一切法的主導者
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0592_Y_003-mulu-2
+    span:
+    - body
+    - 448
+    - 448
+  label: 一　一切法與心簡說
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0592_Y_003-mulu-3
+    span:
+    - body
+    - 1799
+    - 1799
+  label: 二　心為一切法的要因
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0592_Y_003-mulu-4
+    span:
+    - body
+    - 2977
+    - 2977
+  label: 三　心能影響報體之實例
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0592_Y_003-mulu-5
+    span:
+    - body
+    - 4046
+    - 4046
+  label: 四　心為行為善惡之決定者
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0592_Y_003-mulu-6
+    span:
+    - body
+    - 4732
+    - 4732
+  label: 五　從禪定說明心對根身之主宰力
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0592_Y_003-mulu-7
+    span:
+    - body
+    - 5847
+    - 5847
+  label: 六　心對身外事物的影響
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0592_Y_003-mulu-8
+    span:
+    - body
+    - 6574
+    - 6574
+  label: 七　結說
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0592_Y_004-juan-start
+    span:
+    - body
+    - 0
+    - 5285
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0592_Y_004-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 四、學佛三要
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0592_Y_004-mulu-2
+    span:
+    - body
+    - 4
+    - 4
+  label: 一　信願、慈悲、智慧
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0592_Y_004-mulu-3
+    span:
+    - body
+    - 1152
+    - 1152
+  label: 二　儒、耶、佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0592_Y_004-mulu-4
+    span:
+    - body
+    - 2178
+    - 2178
+  label: 三　入門、登堂、入室
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0592_Y_004-mulu-5
+    span:
+    - body
+    - 3056
+    - 3056
+  label: 四　發心、修行、證得
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0592_Y_004-mulu-6
+    span:
+    - body
+    - 3837
+    - 3837
+  label: 五　念佛、吃素、誦經
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0592_Y_005-juan-start
+    span:
+    - body
+    - 0
+    - 3818
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0592_Y_005-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 五、信心及其修學
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0592_Y_005-mulu-2
+    span:
+    - body
+    - 6
+    - 6
+  label: 一　信心的必要
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0592_Y_005-mulu-3
+    span:
+    - body
+    - 466
+    - 466
+  label: 二　正信與迷信
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0592_Y_005-mulu-4
+    span:
+    - body
+    - 1284
+    - 1284
+  label: 三　順信與淨信
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0592_Y_005-mulu-5
+    span:
+    - body
+    - 2206
+    - 2206
+  label: 四　信忍、信求與證信
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0592_Y_005-mulu-6
+    span:
+    - body
+    - 2668
+    - 2668
+  label: 五　正常道與方便道
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0592_Y_006-juan-start
+    span:
+    - body
+    - 0
+    - 7059
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0592_Y_006-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 六、菩提心的修習次第
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0592_Y_006-mulu-2
+    span:
+    - body
+    - 8
+    - 8
+  label: 一　菩提心是大乘法種
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0592_Y_006-mulu-3
+    span:
+    - body
+    - 860
+    - 860
+  label: 二　菩提心的類別
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0592_Y_006-mulu-4
+    span:
+    - body
+    - 1276
+    - 1276
+  label: 三　菩提心之本在悲
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0592_Y_006-mulu-5
+    span:
+    - body
+    - 2008
+    - 2008
+  label: 四　菩提心修習的前提
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0592_Y_006-mulu-6
+    span:
+    - body
+    - 3240
+    - 3240
+  label: 五　修習菩提心的所依——知母、念恩、求報恩
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0592_Y_006-mulu-7
+    span:
+    - body
+    - 5293
+    - 5293
+  label: 六　菩提心的正修——慈、悲、增上意樂
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0592_Y_006-mulu-8
+    span:
+    - body
+    - 6285
+    - 6285
+  label: 七　菩提心的成就
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0592_Y_006-mulu-9
+    span:
+    - body
+    - 6510
+    - 6510
+  label: 八　菩提心的次第進修
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0592_Y_007-juan-start
+    span:
+    - body
+    - 0
+    - 7807
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0592_Y_007-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 七、慈悲為佛法宗本
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0592_Y_007-mulu-2
+    span:
+    - body
+    - 7
+    - 7
+  label: 一　佛法以慈悲為本
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0592_Y_007-mulu-3
+    span:
+    - body
+    - 978
+    - 978
+  label: 二　慈悲的根源
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0592_Y_007-mulu-4
+    span:
+    - body
+    - 2290
+    - 2290
+  label: 三　慈悲與仁愛的比較
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0592_Y_007-mulu-5
+    span:
+    - body
+    - 4832
+    - 4832
+  label: 四　慈悲心與慈悲行
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0592_Y_007-mulu-6
+    span:
+    - body
+    - 5837
+    - 5837
+  label: 五　慈悲的長養
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0592_Y_007-mulu-7
+    span:
+    - body
+    - 6739
+    - 6739
+  label: 六　慈悲的體驗
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0592_Y_008-juan-start
+    span:
+    - body
+    - 0
+    - 4644
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0592_Y_008-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 八、自利與利他
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0592_Y_008-mulu-2
+    span:
+    - body
+    - 5
+    - 5
+  label: 一　問題的提出
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0592_Y_008-mulu-3
+    span:
+    - body
+    - 491
+    - 491
+  label: 二　「利」是什麼
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0592_Y_008-mulu-4
+    span:
+    - body
+    - 1435
+    - 1435
+  label: 三　重於利他的大乘
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0592_Y_008-mulu-5
+    span:
+    - body
+    - 2768
+    - 2768
+  label: 四　長在生死利眾生
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0592_Y_008-mulu-6
+    span:
+    - body
+    - 3814
+    - 3814
+  label: 五　慈悲為本的人菩薩行
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0592_Y_009-juan-start
+    span:
+    - body
+    - 0
+    - 14509
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0592_Y_009-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 九、慧學概說
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0592_Y_009-mulu-2
+    span:
+    - body
+    - 4
+    - 4
+  label: 一　佛學之要在慧學
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0592_Y_009-mulu-3
+    span:
+    - body
+    - 12
+    - 12
+  label: 唯慧學足以表彰佛法之特色
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0592_Y_009-mulu-4
+    span:
+    - body
+    - 666
+    - 666
+  label: 唯慧學能達佛教之奧處
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0592_Y_009-mulu-5
+    span:
+    - body
+    - 1403
+    - 1403
+  label: 唯依慧學能成聖者
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0592_Y_009-mulu-6
+    span:
+    - body
+    - 1979
+    - 1979
+  label: 二　慧之名義與究極體相
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0592_Y_009-mulu-7
+    span:
+    - body
+    - 1989
+    - 1989
+  label: 慧之名義
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0592_Y_009-mulu-8
+    span:
+    - body
+    - 2645
+    - 2645
+  label: 慧之究極體相
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0592_Y_009-mulu-9
+    span:
+    - body
+    - 3849
+    - 3849
+  label: 三　智慧之類別
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0592_Y_009-mulu-10
+    span:
+    - body
+    - 3855
+    - 3855
+  label: 三種智慧
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0592_Y_009-mulu-11
+    span:
+    - body
+    - 5883
+    - 5883
+  label: 二種智慧
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0592_Y_009-mulu-12
+    span:
+    - body
+    - 6841
+    - 6841
+  label: 四　慧之觀境
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0592_Y_009-mulu-13
+    span:
+    - body
+    - 6846
+    - 6846
+  label: 三乘共慧
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0592_Y_009-mulu-14
+    span:
+    - body
+    - 8425
+    - 8425
+  label: 大乘不共慧
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0592_Y_009-mulu-15
+    span:
+    - body
+    - 9892
+    - 9892
+  label: 五　慧之進修
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0592_Y_009-mulu-16
+    span:
+    - body
+    - 9897
+    - 9897
+  label: 聞慧
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0592_Y_009-mulu-17
+    span:
+    - body
+    - 11002
+    - 11002
+  label: 思慧
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0592_Y_009-mulu-18
+    span:
+    - body
+    - 12065
+    - 12065
+  label: 修慧
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0592_Y_009-mulu-19
+    span:
+    - body
+    - 12509
+    - 12509
+  label: 六　慧學進修之成就
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0592_Y_009-mulu-20
+    span:
+    - body
+    - 12517
+    - 12517
+  label: 成信戒定慧之果
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0592_Y_009-mulu-21
+    span:
+    - body
+    - 13796
+    - 13796
+  label: 成涉俗濟世之用
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0592_Y_010-juan-start
+    span:
+    - body
+    - 0
+    - 6039
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0592_Y_010-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 十、解脫者之境界
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0592_Y_010-mulu-2
+    span:
+    - body
+    - 6
+    - 6
+  label: 一　解脫即是自由
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0592_Y_010-mulu-3
+    span:
+    - body
+    - 1215
+    - 1215
+  label: 二　解脫的層次
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0592_Y_010-mulu-4
+    span:
+    - body
+    - 2257
+    - 2257
+  label: 三　解脫的重點
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0592_Y_010-mulu-5
+    span:
+    - body
+    - 3940
+    - 3940
+  label: 四　解脫者之心境
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0592_Y_010-mulu-6
+    span:
+    - body
+    - 4937
+    - 4937
+  label: 五　解脫者之生活
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0592_Y_010-mulu-7
+    span:
+    - body
+    - 5732
+    - 5732
+  label: 六　解脫與究竟解脫
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0592_Y_011-juan-start
+    span:
+    - body
+    - 0
+    - 10190
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0592_Y_011-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 十一、佛教之涅槃觀
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0592_Y_011-mulu-2
+    span:
+    - body
+    - 6
+    - 6
+  label: 一　涅槃之意義
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0592_Y_011-mulu-3
+    span:
+    - body
+    - 481
+    - 481
+  label: 二　從生死說起
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0592_Y_011-mulu-4
+    span:
+    - body
+    - 3923
+    - 3923
+  label: 三　涅槃之一般意義
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0592_Y_011-mulu-5
+    span:
+    - body
+    - 5365
+    - 5365
+  label: 四　涅槃之深究
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0592_Y_011-mulu-6
+    span:
+    - body
+    - 9953
+    - 9953
+  label: 五　結說
+  type: mulu
+  level: 1
+hash: sha256:30ecca57be136f3d23f8f1e1c5bdd07cb653e0c9dfefe0f92c140ac6d888c4d3
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
